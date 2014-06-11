@@ -1,3 +1,3 @@
 Welcome to the imBMW wiki!
 
-[Инструкции на русском](https://github.com/toxsedyshev/imBMW/wiki/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC)
+[Инструкции RU](https://github.com/toxsedyshev/imBMW/wiki/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-RU)
